@@ -1,18 +1,28 @@
-# GitHub Repository Bootstrap
+# GeospatialTwinMesh
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Reusable geospatial and spatial-temporal capability context for coordinate systems, geocoding, raster and vector layers, routing, geofencing, asset location, spatial joins, and time-aware digital-twin snapshots.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Geospatial applications often need consistent ways to interpret location, spatial relationships, and changes over time. GeospatialTwinMesh documents a shared capability concept for reusable spatial primitives that can support multiple domain products without owning their domain-specific risk models or operational decisions.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The capability areas described here include:
+- Coordinate-system and geocoding context.
+- Raster and vector data layers.
+- Spatial relationships, joins, and asset locations.
+- Routing and geofencing primitives.
+- Time-aware snapshots for spatial and digital-twin use cases.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+This is a shared capability concept, not a standalone end-user application or a complete 3D simulation platform. Its ownership, consumers, contracts, compatibility, and distribution form remain open for validation. No architecture or implementation decision is implied.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Capability overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not geospatial product functionality.
 
 ## Why this exists
 
